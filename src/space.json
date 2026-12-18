@@ -1,0 +1,8 @@
+{
+  "description": "生图工作台：选项滑块调角色服装表情姿势背景画风、标签模型LoRA提示词管理。",
+  "entry": "client/dist/index.html",
+  "name": "生图工房提示词管理",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "image-prompt-studio"
+}

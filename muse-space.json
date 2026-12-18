@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "生图工房提示词管理",
+  "version": "1.0.0",
+  "category": "视频",
+  "tags": [
+    "生图",
+    "提示词",
+    "LoRA"
+  ],
+  "summary": "拨滑块拼生图提示词，标签模型与作品一处管",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
